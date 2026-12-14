@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tranquility – Apollo Guidance Computer</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Tranquility <span>Apollo Guidance Computer · Luminary099 (Apollo 11 LM)</span></h1>
+      <div id="dsky" class="dsky" aria-label="DSKY"></div>
+      <div id="status" class="status" role="status"></div>
+      <details class="help">
+        <summary>How to use it</summary>
+        <p>Click the keys or use your keyboard: digits, <kbd>V</kbd> VERB, <kbd>N</kbd> NOUN,
+          <kbd>+</kbd>/<kbd>-</kbd>, <kbd>Enter</kbd> ENTR, <kbd>Backspace</kbd> CLR, <kbd>P</kbd> PRO,
+          <kbd>R</kbd> RSET, <kbd>K</kbd> KEY REL.</p>
+        <ul>
+          <li><b>V35E</b> (VERB 3 5 ENTR): lamp test.</li>
+          <li><b>V16N36E</b>: show the mission clock (hours, minutes, hundredths of a second).</li>
+          <li><b>V37E 00E</b>: go to program 00 (idle).</li>
+          <li><b>RSET</b>: clear the RESTART and OPR ERR lamps.</li>
+        </ul>
+      </details>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

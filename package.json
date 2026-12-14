@@ -4,7 +4,6 @@
   "description": "Apollo Guidance Computer emulator in the browser, running the original Apollo 11 flight software.",
   "private": true,
   "type": "module",
-  "license": "MIT",
   "engines": { "node": ">=22.18" },
   "scripts": {
     "rope": "node scripts/build-rope.ts",
