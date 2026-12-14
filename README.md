@@ -46,8 +46,10 @@ npm run build    # static site in dist/
 ```
 
 The site is plain static files, so `dist/` can be served from anywhere. The
-included workflow (`.github/workflows/pages.yml`) builds and publishes it with
-GitHub Pages once Pages is set to use GitHub Actions in the repository settings.
+CI workflow (`.github/workflows/ci.yml`) runs the tests and the build on every
+push and pull request. Pushes to `main` are published with GitHub Pages only
+when the tests pass, once Pages is set to use GitHub Actions in the repository
+settings.
 
 ## How it fits together
 
