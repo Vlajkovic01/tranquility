@@ -1,0 +1,22 @@
+{
+  "name": "tranquility",
+  "version": "0.1.0",
+  "description": "Apollo Guidance Computer emulator in the browser, running the original Apollo 11 flight software.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "rope": "node scripts/build-rope.ts",
+    "dev": "npm run rope && vite",
+    "build": "npm run rope && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "@types/node": "^22.0.0"
+  }
+}
